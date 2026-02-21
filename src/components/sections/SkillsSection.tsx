@@ -20,7 +20,8 @@ import {
   SiNodedotjs, SiExpress, SiMongodb,
   SiGit, SiGithub, SiPostman, SiVercel,
   SiTypescript, SiVite, SiNextdotjs, SiMysql, SiPostgresql,
-  SiAppwrite, SiSentry, SiRender, SiCplusplus, SiC
+  SiAppwrite, SiSentry, SiRender, SiCplusplus, SiC,
+  SiAmazon, SiDocker
 } from "react-icons/si";
 import { FiLayers, FiCode, FiServer, FiTool, FiCpu } from "react-icons/fi";
 import { VscVscode } from "react-icons/vsc";
@@ -82,6 +83,8 @@ const skillCategories = [
       { name: "Sentry", icon: SiSentry, color: "#362D59" },
       { name: "Vercel", icon: SiVercel, color: "#ffffff" },
       { name: "Render", icon: SiRender, color: "#46E3B7" },
+      { name: "AWS", icon: SiAmazon, color: "#FF9900" },
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
     ],
   },
   {
