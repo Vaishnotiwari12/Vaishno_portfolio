@@ -31,7 +31,6 @@ import emertexLogo from "@/assets/emertex-logo.png";
  */
 const experiences = [
   {
-<<<<<<< HEAD
     title: "Web Development (Backend) Intern",
     company: "Notworking (MSME, Govt. of India)",
     location: "Remote",
@@ -41,8 +40,6 @@ const experiences = [
     logo: null,
   },
   {
-=======
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
     title: "Full Stack Developer",
     company: "Veridia.io",
     location: "Bangalore, Remote",
@@ -99,7 +96,6 @@ export function ExperienceSection() {
                 
                 {/* ========== COMPANY LOGO ========== */}
                 <div className="w-20 h-20 md:w-24 md:h-24 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-lg">
-<<<<<<< HEAD
                   {exp.logo ? (
                     <img 
                       src={exp.logo} 
@@ -111,13 +107,6 @@ export function ExperienceSection() {
                       {exp.company.charAt(0)}
                     </span>
                   )}
-=======
-                  <img 
-                    src={exp.logo} 
-                    alt={`${exp.company} Logo`} 
-                    className="w-full h-full object-contain rounded-lg"
-                  />
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
                 </div>
                 
                 {/* ========== EXPERIENCE CONTENT ========== */}
