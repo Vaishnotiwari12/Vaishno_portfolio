@@ -1,11 +1,3 @@
-<<<<<<< HEAD
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { FiGithub, FiExternalLink } from "react-icons/fi";
-import { useRef, MouseEvent } from "react";
-
-import veridiaProject from "@/assets/veridia-project.png";
-import resumecraftProject from "@/assets/resumecraft-project.png";
-=======
 /**
  * ProjectsSection Component
  * 
@@ -17,18 +9,16 @@ import resumecraftProject from "@/assets/resumecraft-project.png";
  * - Hover animations for interactivity
  */
 
-import { motion } from "framer-motion";
+import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { FiGithub, FiExternalLink } from "react-icons/fi";
+import { useRef, MouseEvent } from "react";
 
-// Import project thumbnail images
 import veridiaProject from "@/assets/veridia-project.png";
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
+import resumecraftProject from "@/assets/resumecraft-project.png";
 import tourvistoProject from "@/assets/tourvisto-project.png";
 import stemSafariProject from "@/assets/stem-safari-project.png";
 import healthChatbotProject from "@/assets/health-chatbot-project.png";
 
-<<<<<<< HEAD
-=======
 /**
  * Projects Data Array
  * Each project contains:
@@ -40,7 +30,7 @@ import healthChatbotProject from "@/assets/health-chatbot-project.png";
  * - demo: Link to live deployment
  * - category: Project type (Full-stack, Frontend, Backend)
  */
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
+
 const projects = [
   {
     title: "Smart Hiring & Applicant Tracking System",
@@ -52,18 +42,15 @@ const projects = [
     category: "Full-stack",
   },
   {
-<<<<<<< HEAD
     title: "ResumeCraftAI – ATS Resume Builder & Analyzer",
     description: "An AI-powered web application that helps job seekers create professional, ATS-friendly resumes with intelligent analysis, scoring, and actionable feedback.",
     image: resumecraftProject,
-    tech: ["React 18", "TypeScript", "Tailwind CSS", "Supabase", "Google Gemini AI", "Zod", "Framer Motion"],
+    tech: ["React.js", "Tailwind CSS", "Axios", "Vite", "Node.js", "Express.js", "MongoDB", "Clerk"],
     github: "https://github.com/Vaishnotiwari12/ResumeCraftAI",
-    demo: "https://www.resumescraftai.tech/",
+    demo: "https://resumecraft-ai.vercel.app/",
     category: "Full-stack",
   },
   {
-=======
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
     title: "Tourvisto AI Travel Dashboard",
     description: "A modern AI-powered travel agency platform with admin dashboard featuring intelligent trip planning, booking management, and analytics powered by Gemini AI.",
     image: tourvistoProject,
@@ -101,7 +88,6 @@ const projects = [
   },
 ];
 
-<<<<<<< HEAD
 function ProjectCard({ project, index }: { project: typeof projects[0]; index: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
@@ -203,125 +189,26 @@ export function ProjectsSection() {
   return (
     <section id="projects" className="min-h-screen flex items-center px-6 py-24" style={{ perspective: 1200 }}>
       <div className="max-w-7xl mx-auto w-full">
-=======
-export function ProjectsSection() {
-  return (
-    <section id="projects" className="min-h-screen flex items-center px-6 py-24">
-      <div className="max-w-7xl mx-auto w-full">
-        
-        {/* ========== SECTION HEADER ========== */}
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-<<<<<<< HEAD
           <p className="text-primary font-medium mb-2 tracking-wider uppercase text-sm">
             Portfolio Showcase
           </p>
           <h2 className="text-4xl md:text-5xl font-bold font-display mb-4">
             Featured <span className="text-gradient">Projects</span>
           </h2>
-=======
-          {/* Subtitle */}
-          <p className="text-primary font-medium mb-2 tracking-wider uppercase text-sm">
-            Portfolio Showcase
-          </p>
-          {/* Main Title with gradient text */}
-          <h2 className="text-4xl md:text-5xl font-bold font-display mb-4">
-            Featured <span className="text-gradient">Projects</span>
-          </h2>
-          {/* Description */}
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
           <p className="text-muted-foreground max-w-2xl mx-auto">
             A collection of my recent work across various technologies and domains
           </p>
         </motion.div>
 
-<<<<<<< HEAD
         <div className="grid md:grid-cols-2 gap-8">
           {projects.map((project, index) => (
             <ProjectCard key={project.title} project={project} index={index} />
-=======
-        {/* ========== PROJECTS GRID ========== */}
-        {/* 2-column grid on medium screens and up */}
-        <div className="grid md:grid-cols-2 gap-8">
-          {projects.map((project, index) => (
-            <motion.article
-              key={project.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }} // Staggered animation
-              className="group glass rounded-2xl overflow-hidden"
-            >
-              {/* ========== PROJECT IMAGE ========== */}
-              <div className="relative h-48 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                {/* Gradient overlay for better text readability */}
-                <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
-                {/* Category badge */}
-                <span className="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-medium bg-primary/20 text-primary backdrop-blur-sm">
-                  {project.category}
-                </span>
-              </div>
-
-              {/* ========== PROJECT CONTENT ========== */}
-              <div className="p-6 space-y-4">
-                {/* Project Title - changes color on hover */}
-                <h3 className="text-xl font-bold font-display group-hover:text-primary transition-colors duration-300">
-                  {project.title}
-                </h3>
-                
-                {/* Project Description */}
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {project.description}
-                </p>
-
-                {/* ========== TECHNOLOGY STACK ========== */}
-                <div className="flex flex-wrap gap-2">
-                  {project.tech.map((tech) => (
-                    <span
-                      key={tech}
-                      className="px-2 py-1 rounded-md text-xs font-medium bg-muted text-muted-foreground"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-
-                {/* ========== PROJECT LINKS ========== */}
-                <div className="flex items-center gap-4 pt-2">
-                  {/* GitHub Link */}
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors duration-300"
-                  >
-                    <FiGithub className="w-4 h-4" />
-                    Code
-                  </a>
-                  {/* Live Demo Link */}
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors duration-300"
-                  >
-                    <FiExternalLink className="w-4 h-4" />
-                    Live Demo
-                  </a>
-                </div>
-              </div>
-            </motion.article>
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
           ))}
         </div>
       </div>
