@@ -45,9 +45,9 @@ const projects = [
     title: "ResumeCraftAI – ATS Resume Builder & Analyzer",
     description: "An AI-powered web application that helps job seekers create professional, ATS-friendly resumes with intelligent analysis, scoring, and actionable feedback.",
     image: resumecraftProject,
-    tech: ["React.js", "Tailwind CSS", "Axios", "Vite", "Node.js", "Express.js", "MongoDB", "Clerk"],
+    tech: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Supabase", "PostgreSQL", "Google Gemini AI", "Vercel", "Deno", "Framer Motion", "Zod"],
     github: "https://github.com/Vaishnotiwari12/ResumeCraftAI",
-    demo: "https://resumecraft-ai.vercel.app/",
+    demo: "https://www.resumescraftai.tech/",
     category: "Full-stack",
   },
   {
