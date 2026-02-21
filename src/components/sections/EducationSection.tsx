@@ -89,13 +89,8 @@ export function EducationSection() {
               <div className="flex items-center gap-3 pt-2">
                 <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 border border-primary/20">
                   <FiAward className="w-5 h-5 text-primary" />
-<<<<<<< HEAD
                   <span className="font-semibold text-foreground">7.9 CGPA</span>
                   <span className="text-sm text-muted-foreground">(till 7th sem)</span>
-=======
-                  <span className="font-semibold text-foreground">7.8 CGPA</span>
-                  <span className="text-sm text-muted-foreground">(till 6th sem)</span>
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
                 </div>
               </div>
             </div>
