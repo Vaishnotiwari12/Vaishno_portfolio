@@ -3,11 +3,7 @@ import { createContext, useContext, useEffect, useState, ReactNode } from "react
 type Theme = "dark" | "light";
 
 interface ThemeContextType {
-<<<<<<< HEAD
-  theme: Theme
-=======
   theme: Theme;
->>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
   toggleTheme: () => void;
 }
 
