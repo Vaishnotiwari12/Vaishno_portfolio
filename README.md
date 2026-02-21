@@ -1,13 +1,22 @@
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 ## Project info
 
 **URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+=======
+# Welcome to your project
+
+## Project info
+
+**URL**: https://example.com/projects/REPLACE_WITH_PROJECT_ID
+>>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
+<<<<<<< HEAD
 **Use Lovable**
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
@@ -17,6 +26,11 @@ Changes made via Lovable will be committed automatically to this repo.
 **Use your preferred IDE**
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+=======
+**Use your preferred IDE**
+
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will be reflected wherever you deploy your project.
+>>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -62,6 +76,7 @@ This project is built with:
 
 ## How can I deploy this project?
 
+<<<<<<< HEAD
 Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
@@ -71,3 +86,10 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+=======
+Deploy the project using your preferred hosting platform. Common options include Vercel, Netlify, and GitHub Pages.
+
+## Can I connect a custom domain to this project?
+
+Yes, most hosting providers support connecting a custom domain. Refer to your host's documentation for detailed steps.
+>>>>>>> 920dc1e1e1fafeea386a04d35a1c479478f0229b
